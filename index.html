@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Store</title>
+    <link rel="stylesheet" href="output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .bdr {
+            border-radius: 50%;
+        }
+
+        /* .bdr2 {
+            border-bottom: none;
+            border-left: none;
+            border-right: none;
+        } */
+
+        .checked {
+            color: #ff9f43;
+        }
+
+        .fa-truck {
+            background-color: pink;
+            border-radius: 50%;
+            height: 41px;
+            width: 41px;
+            padding-top: 14px;
+        }
+
+        .fa-cart-shopping {
+            background-color: pink;
+            border-radius: 50%;
+            height: 41px;
+            width: 41px;
+            padding-top: 14px;
+        }
+
+        .fa-arrow-left {
+            background-color: pink;
+            border-radius: 50%;
+            height: 41px;
+            width: 41px;
+            padding-top: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ----header start--------- -->
+    <header>
+        <div class="mx-auto h-[70px] flex items-center justify-between w-[93%]">
+           <a href="index1.html"><img src="img/logo.png" alt="BE Bold" class="w-[106px] pt-[13px]"></a> 
+
+            <div class="">
+                <ul class="flex mt-[13px]">
+                    <li
+                        class="p-[19px] h-[70px] hover:text-pink-300 border border-transparent hover:border-t-pink-300 bdr2">
+                        <a href="shopall.html">SHOP ALL</a>
+                    </li>
+                    <li class="p-[19px] h-[70px] hover:text-pink-300 border border-transparent hover:border-t-pink-300">
+                        <a href="makeup.html">MAKE UP</a>
+                    </li>
+                    <li class="p-[19px] h-[70px] hover:text-pink-300 border border-transparent hover:border-t-pink-300">
+                        <a href="skincare.html">SKIN CARE</a>
+                    </li>
+                    <li class="p-[19px] h-[70px] hover:text-pink-300 border border-transparent hover:border-t-pink-300">
+                        <a href="haircare.html">HAIR CARE</a>
+                    </li>
+                    <li class="p-[19px] h-[70px] hover:text-pink-300 border border-transparent hover:border-t-pink-300">
+                        <a href="about.html">ABOUT</a>
+                    </li>
+                    <li class="p-[19px] h-[70px] hover:text-pink-300 border border-transparent hover:border-t-pink-300">
+                        <a href="contact.html">CONTACT</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="flex items-center">
+                <div class=" w-[21px] mt-[13px]">
+                    <img src="img/agent.svg" alt="">
+                </div>
+                <div class="font-bold mt-[18px] ml-[17px]">$0.00
+                </div>
+                <div class="w-[15px] mt-[18px] ml-[5px]"><img src="img/bag.svg" alt=""></div>
+                <div class="bg-black text-amber-50 bdr w-[21px] h-[23px] text-center">0</div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ------header end--------- -->
+
+
+    <div class="relative">   <!-- --------main page start-------- -->
+<main>
+
+    <div class="mx-auto bg-[url(img/main.jpg)] bg-fixed w-[95%] h-[600px] bg-cover mt-4">
+          <div class="flex flex-col justify-center items-start h-[600px] pl-[60px]">
+              <div class="">
+
+                <h4 class="text-white">NEW IN TOWN</h4>
+                <h1 class="text-5xl text-white font-normal pt-3">The new beauty <br>collection</h1>
+                <p class="text-[21px] text-white pt-4 pb-4">This new collection brings with it the most <br>exciting lorem
+                    ipsum
+                    dolor sit amet.</p>
+
+                <button class="bg-[#ffffff] text-[16px] w-[130px] p-[11px] hover:text-pink-300">
+                    <a href="#">SHOP NOW</a>
+                </button>
+            </div>
+          </div>
+    </div>
+
+    <div class="flex items-center justify-between w-[95%] mx-auto mt-4 ">
+        <img src="img/logo1.png" alt="LOGO" class="w-[180px] border border-black/20">
+        <img src="img/logo2.png" alt="LOGO" class="w-[180px] border border-black/20">
+        <img src="img/logo3.png" alt="LOGO" class="w-[180px] border border-black/20">
+        <img src="img/logo4.png" alt="LOGO" class="w-[180px] border border-black/20">
+        <img src="img/logo5.png" alt="LOGO" class="w-[180px] border border-black/20">
+        <img src="img/logo6.png" alt="LOGO" class="w-[180px] border border-black/20">
+
+    </div>
+
+    <!-- --------main page end-------- -->
+
+    <!-- -------trending section start------ -->
+
+    <div class="mt-20 text-center">
+        <h4 class=" text-[17px] text-black/55">Popular Products</h4>
+        <h1 class="text-5xl mt-1">Trending Now</h1>
+    </div>
+
+    <div class="mx-auto w-[96%] mt-5 flex justify-between">
+        <div>
+            <div class=" bg-[url(img/product1.jpg)] bg-cover w-[291px] h-[350px]"><button
+                    class="bg-white rounded-[50px] p-1.5 relative top-5 left-4 hover:bg-white/70"><a href="#"
+                        class="text-black p-2 ">Sale!</a></button></div>
+            <ul class=" flex p-0 mt-3">
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+            </ul>
+            <h2 class="mt-2">Product Name 1</h2>
+            <h2 class="text-black/90 font-bold mt-1"><span class="text-black/50 font-bold">$</span><span
+                    class="text-black/50 font-bold"><del> 75.00</del></span> $59.00</h2>
+        </div>
+
+        <div>
+            <div class=" bg-[url(img/product2.jpg)] bg-cover w-[291px] h-[350px]"><button
+                    class="bg-white rounded-[50px] p-1.5 relative top-5 left-4"><a href="#"
+                        class="text-black p-2">Sale!</a></button></div>
+            <ul class=" flex p-0 mt-3">
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+            </ul>
+            <h2 class="mt-2">Product Name 10</h2>
+            <h2 class="text-black/90 font-bold mt-1"><span class="text-black/50 font-bold">$</span><span
+                    class="text-black/50 font-bold"><del> 75.00</del></span> $59.00</h2>
+        </div>
+        <div>
+            <div class=" bg-[url(img/product3.jpg)] bg-cover w-[291px] h-[350px]"><button
+                    class="bg-white rounded-[50px] p-1.5 relative top-5 left-4"><a href="#"
+                        class="text-black p-2">Sale!</a></button></div>
+            <ul class=" flex p-0 mt-3">
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+            </ul>
+            <h2 class="mt-2">Product Name 11</h2>
+            <h2 class="text-black/90 font-bold mt-1"><span class="text-black/50 font-bold">$</span><span
+                    class="text-black/50 font-bold"><del> 75.00</del></span> $59.00</h2>
+        </div>
+        <div>
+            <div class=" bg-[url(img/product4.jpg)] bg-cover w-[291px] h-[350px]"><button
+                    class="bg-white rounded-[50px] p-1.5 relative top-5 left-4"><a href="#"
+                        class="text-black p-2">Sale!</a></button></div>
+            <ul class=" flex p-0 mt-3">
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+            </ul>
+            <h2 class="mt-2">Product Name 12</h2>
+            <h2 class="text-black/90 font-bold mt-1"><span class="text-black/50 font-bold">$</span><span
+                    class="text-black/50 font-bold"><del> 75.00</del></span> $59.00</h2>
+        </div>
+    </div>
+
+    <!-- -------trending section end------ -->
+
+    <!-- --------------best selling items section start-------- -->
+
+    <div class="mt-20 text-center">
+        <h4 class=" text-[17px] text-black/55">SHOP</h4>
+        <h1 class="text-5xl mt-1">Best Selling</h1>
+    </div>
+
+    <div class="mx-auto w-[96%] mt-5 flex justify-between">
+        <div>
+            <div class=" bg-[url(img/product2.jpg)] bg-cover w-[291px] h-[350px]"><button
+                    class="bg-white rounded-[50px] p-1.5 relative top-5 left-4"><a href="#"
+                        class="text-black p-2">Sale!</a></button></div>
+            <ul class=" flex p-0 mt-3">
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+            </ul>
+            <h2 class="mt-2">Product Name 10</h2>
+            <h2 class="text-black/90 font-bold mt-1"><span class="text-black/50 font-bold">$</span><span
+                    class="text-black/50 font-bold"><del> 75.00</del></span> $59.00</h2>
+        </div>
+
+        <div>
+            <div class=" bg-[url(img/product1.jpg)] bg-cover w-[291px] h-[350px]"><button
+                    class="bg-white rounded-[50px] p-1.5 relative top-5 left-4"><a href="#"
+                        class="text-black p-2">Sale!</a></button></div>
+            <ul class=" flex p-0 mt-3">
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+            </ul>
+            <h2 class="mt-2">Product Name 1</h2>
+            <h2 class="text-black/90 font-bold mt-1"><span class="text-black/50 font-bold">$</span><span
+                    class="text-black/50 font-bold"><del> 75.00</del></span> $59.00</h2>
+        </div>
+        <div>
+            <div class=" bg-[url(img/product3.jpg)] bg-cover w-[291px] h-[350px]"><button
+                    class="bg-white rounded-[50px] p-1.5 relative top-5 left-4"><a href="#"
+                        class="text-black p-2">Sale!</a></button></div>
+            <ul class=" flex p-0 mt-3">
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+            </ul>
+            <h2 class="mt-2">Product Name 11</h2>
+            <h2 class="text-black/90 font-bold mt-1"><span class="text-black/50 font-bold">$</span><span
+                    class="text-black/50 font-bold"><del> 75.00</del></span> $59.00</h2>
+        </div>
+        <div>
+            <div class=" bg-[url(img/product4.jpg)] bg-cover w-[291px] h-[350px]"><button
+                    class="bg-white rounded-[50px] p-1.5 relative top-5 left-4"><a href="#"
+                        class="text-black p-2">Sale!</a></button></div>
+            <ul class=" flex p-0 mt-3">
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+                <li><i class="fa-regular fa-star"></i></li>
+            </ul>
+            <h2 class="mt-2">Product Name 12</h2>
+            <h2 class="text-black/90 font-bold mt-1"><span class="text-black/50 font-bold">$</span><span
+                    class="text-black/50 font-bold"><del> 75.00</del></span> $59.00</h2>
+        </div>
+    </div>
+
+    <!-- --------------best selling items section end-------- -->
+
+    <!-- ----------new collection section start------------ -->
+
+    <div class="mx-auto bg-[url(img/main2.jpg)] bg-fixed w-[95%] h-[600px] bg-center bg-cover mt-4">
+            <div class="flex flex-col justify-center items-start h-[600px] pl-[60px]">
+                        <h4 class="text-white ">NEW IN TOWN</h4>
+                        <h1 class="text-4xl text-white font-normal pt-3">The new beauty <br>collection</h1>
+                        <p class="text-[16px] text-white pt-4 pb-4">Aliquam vulputate, nunc vitae suscipit aliquet, libero arcu
+                            hendrerit <br>sapien.</p>
+
+                <button class="bg-[#ffffff] text-[16px] w-[130px]  p-[11px] hover:text-pink-300">
+                    <a href="#" class="">SHOP NOW</a>
+                </button>
+            </div>
+    </div>
+
+    <!-- -------------comment section start---------- -->
+
+    <div class="mx-auto mt-20 w-[96%] flex">
+
+
+        <div class="mt-[21px] w-[52%] list-none items-center">
+            <h2 class=" text-black/50 font-semibold">Jane Oliver</h2>
+            <li class="text-4xl font-semibold">Lorem ipsum dolor sit amet, consectetur adipiscing Phasellus
+                posuere...</li>
+        </div>
+        <div class="w-[40%] list-none">
+            <ul class=" flex">
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+            </ul>
+            <p class="mt-2 text-[19px]">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus posuere
+                tincidunt purus,
+                eu consectetur eros sodales nec. Maecenas ac erat pretium, ultricies nibh quis, mattis
+                massa.
+            </p>
+            <h2 class="font-semibold text-black/50 mt-3 mb-2 underline">James Oliver</h2>
+
+            <ul class=" flex mt-15">
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+            </ul>
+            <p class="mt-2 text-[19px]">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus posuere
+                tincidunt purus,
+                eu consectetur eros sodales nec. Maecenas ac erat pretium, ultricies nibh quis, mattis
+                massa.
+            </p>
+            <h2 class="font-semibold text-black/50 mt-3 mb-2 underline">James Oliver</h2>
+            <ul class=" flex mt-15">
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+                <li><i class="fa fa-star checked"></i></li>
+            </ul>
+            <p class="mt-2 text-[19px]">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus posuere
+                tincidunt purus,
+                eu consectetur eros sodales nec. Maecenas ac erat pretium, ultricies nibh quis, mattis
+                massa.
+            </p>
+            <h2 class="font-semibold text-black/50 mt-3 mb-2 underline">James Oliver</h2>
+            </ul>
+        </div>
+    </div>
+
+    <!-- -------------comment section end---------- -->
+
+    <!-- -----------poster section start----------- -->
+
+    <div class="mx-auto w-[96%] h-[550px] flex justify-between">
+        <div class="w-[49%] h-[500px] bg-[url(img/poster1.jpg)] bg-cover bg-center">
+              <div class="flex flex-col justify-center items-start h-[400px] pl-[60px]">
+            <div>
+            <h4 class="text-white pt-3 text-[16px]">NEW COLLECTIONS</h4>
+                <h1 class="text-4xl text-white font-normal pt-3">Awesome <br>Makeup <br>Kit Gift <br>Sets</h1>
+                <p class="text-[21px] text-white pt-4">Find your unique <br>style.</p>
+
+                <button class="bg-[#ffffff] text-[16px] w-[130px] p-[11px] mt-4">
+                    <a href="#" class="hover:text-pink-300">SHOP NOW</a>
+                </button>
+            </div>
+            </div>
+            </div>
+
+
+         <div class="w-[49%] h-[500px] bg-[url(img/poster2.jpg)] bg-cover bg-center">
+              <div class="flex flex-col justify-center items-start h-[400px] pl-[60px]">
+            <div class="">
+            <h4 class="text-white pt-3 text-[16px]">NEW COLLECTIONS</h4>
+                <h1 class="text-4xl text-white font-normal pt-3">Awesome <br>Makeup <br>Kit Gift <br>Sets</h1>
+                <p class="text-[21px] text-white pt-4">Find your unique <br>style.</p>
+
+                <button class="bg-[#ffffff] text-[16px] w-[130px] p-[11px] mt-4">
+                    <a href="#" class="hover:text-pink-300">SHOP NOW</a>
+                </button>
+            </div>
+            </div>
+            </div>
+        </div>
+
+    <!-- -----------poster section end----------- -->
+
+    <!-- -----------why choose us start------------- -->
+
+    <div class="mx-auto w-[95%] h-[300px] mt-[50px] flex">
+        <div class="text-black/60 w-[23%]">Why choose us</div>
+        <div class="w-[25%]"><i class="fa-regular fa-truck"></i><span class="ml-2 font-semibold text-2xl">Fast Delivery</span>
+            <div class="h-[200px] pl-[21px]">Lorem ipsum dolor sit <br>amet, consectetur <br>adipiscing elit. Ut elit <br>tellus, luctus nec <br>ullamcorper mattis.
+            </div>
+        </div>
+        <div class="w-[23%] "><i class="fa-solid fa-cart-shopping"></i><span class="ml-2 font-semibold text-2xl">Free Shipping</span>
+            <div class="h-[200px] pl-[21px]">Lorem ipsum dolor sit <br>amet, consectetur <br>adipiscing elit. Ut elit <br>tellus, luctus nec <br>ullamcorper mattis.
+            </div>
+        </div>
+        <div class="w-[25%]"><i class="fa fa-arrow-left"></i><span class="ml-2 font-semibold text-2xl">Easy Returns</span>
+            <div class="h-[200px] pl-[21px] ">Lorem ipsum dolor sit <br>amet, consectetur <br>adipiscing elit. Ut elit<br> tellus, luctus nec <br>ullamcorper mattis.
+            </div>
+        </div>
+    </div>
+
+    <div class="fixed flex flex-col bottom-60 right-2 gap-3">
+        <button class="bg-blue-500 w-[141px] h-[51px]"><a href="#" class=" p-3 flex gap-2 text-white"><img src="img/cart_trolly.svg" alt="">Buy Now</a></button>
+        <button class="bg-blue-500 w-[141px] h-[51px]"><a href="#" class=" p-3 flex gap-2 text-white"><img src="img/paintlogo.svg" alt="" >Customize</a></button>
+    </div>
+
+    <div class="fixed bottom-2 right-4 "><button class="bg-pink-200 rounded-full h-[61px] w-[61px]"><div class="bg-green-400 rounded-full h-[27px] w-[27px] text-[17px]">0</div><img src="img/cart_trolly.svg" alt="" class="pl-[13px] relative bottom-[9px]"></button>
+                </div>
+
+    <!-- -----------why choose us end------------- -->
+</main>
+
+    </div> 
+    <!-- --------------footer----------------- -->
+
+    <!-- ----------footer search section----- -->
+<footer>
+    <div class="w-full h-[500px]">
+        <div class="mx-auto w-[96%] h-[161px] flex justify-between border-black/20 border-b  bg-pink-50" >
+            <div class="flex flex-row justify-center items-center h-[130px] pl-[11px] text-2xl font-semibold">Subscribe to our news letter</div>
+            <div class="flex flex-row justify-center items-center h-[161px] pr-2.5">
+            <input
+            type="text"
+            placeholder="Your email addresss...."
+            class="w-[466px] h-[47px] pl-[11px] placeholder-black/70 placeholder:text-[20px] bg-white text-left"/>
+            <button
+            class="w-[151px] h-[47px] bg-black ml-[7px] text-white font-semibold text-[18px]">
+            SUBSCRIBE</button>
+            </div>
+        </div>
+
+         <!-- ----------footer search section end----- -->
+
+          <!-- ----------footer contact section----- -->
+
+
+        <div class="flex  w-[96%] h-[270px] mx-auto bg-pink-50 border-black/20 border-b">
+            
+            <div class="w-[40%] flex justify-start items-end h-[131px] pl-5"><img src="img/logo.png" alt="" class="w-[106px]">
+            </div>
+            
+            <div class="flex-row justify-center items-center w-[20%] pl-5">
+            <div class="h-[21px]"></div>
+            <p class="text-[17px] pb-0.5"><a href="#">Shop All</a></p>
+            <p class="text-[17px] pb-0.5"><a href="#">Make Up</a></p>
+            <p class="text-[17px] pb-0.5"><a href="#">Skin Care</a></p>
+            <p class="text-[17px] pb-0.5"><a href="#">Hair Care</a></p>
+            <p class="text-[17px] pb-0.5"><a href="#">About</a></p>
+            <p class="text-[17px]"><a href="#">Contact</a></p>
+            </div>
+           
+            
+            <div class="flex-row justify-center items-center w-[20%] pl-5">
+            <div class="h-[41px]"></div>
+            <p class="text-[17px] pb-0.5">Refund Policy</p>
+            <p class="text-[17px] pb-0.5">Terms & Conditions</p>
+            <p class="text-[17px] pb-0.5">FAQ</p>
+            <p class="text-[17px] ">Privacy Policy</p>
+            </div>
+
+            <div class=" flex items-center justify-end w-[20%]">
+                <img src="img/facebook.svg" alt="" class="w-[21px] h-[21px] mr-2">
+                <img src="img/tweeter.svg" alt="" class="w-[21px] h-[21px] mr-2">
+                <img src="img/insta.svg" alt="" class="w-[21px] h-[21px] mr-2">
+            </div>
+            
+        </div>
+
+        <!-- ----------footer contact section end----- -->
+
+        <!-- ----------footer copywrite section----- -->
+
+        <div class="flex justify-start items-center pl-3  w-[96%] h-[140px] mx-auto bg-pink-50">
+            <p class="text-[17px]">Copyright © 2025 Be Bold | Powered by Be Bold</p>
+        </div>
+</div>
+
+</footer>
+
+
+
+
+
+
+</body>
+
+</html>

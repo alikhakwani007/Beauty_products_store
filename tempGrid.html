@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Grid Layout Page - Tailwind</title>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- 🌟 NAVBAR -->
+  <nav class="bg-white shadow-md">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-indigo-600">MyWebsite</h1>
+
+      <ul class="flex gap-6 text-sm font-medium">
+        <li><a href="#" class="hover:text-indigo-600">Home</a></li>
+        <li><a href="#" class="hover:text-indigo-600">About</a></li>
+        <li><a href="#" class="hover:text-indigo-600">Services</a></li>
+        <li><a href="#" class="hover:text-indigo-600">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 🌟 MAIN CONTENT (GRID) -->
+  <main class="max-w-6xl mx-auto px-6 py-10">
+
+    <h2 class="text-3xl font-semibold mb-6 text-center">Main Content Area</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <!-- Card 1 -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-2">Card One</h3>
+        <p class="text-sm text-gray-600">
+          This is a responsive grid card. You can add text, images, or anything.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-2">Card Two</h3>
+        <p class="text-sm text-gray-600">
+          Perfect for layouts using Tailwind CSS with grid system.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-2">Card Three</h3>
+        <p class="text-sm text-gray-600">
+          You can add more sections and customize as much as you want.
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- 🌟 FOOTER -->
+  <footer class="bg-white mt-10 shadow-inner">
+    <div class="max-w-6xl mx-auto px-6 py-6 text-center text-sm text-gray-600">
+      © 2025 MyWebsite. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
